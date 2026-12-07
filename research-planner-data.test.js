@@ -131,5 +131,31 @@ const cases = [
     assert.throws(() => intake.validate(copy, { allowTestFixture: true }), /science pack/);
   }]
 ];
+
+const baseGameDataset = require("./research-data/2.1.25/base-game.json");
+cases.push(["Base Game intake has a closed, normalized non-combat prerequisite graph", () => {
+  assert.equal(baseGameDataset.edition, "base");
+  assert.equal(baseGameDataset.gameVersion, "2.1.25");
+  assert.equal(baseGameDataset.technologies.length, 96);
+  const byId = new Map(baseGameDataset.technologies.map(tech => [tech.id, tech]));
+  assert.equal(byId.size, baseGameDataset.technologies.length);
+  for (const tech of byId.values()) {
+    assert.equal(tech.policyReview, "approved");
+    assert.ok(tech.name.ja && tech.name.en && tech.name["zh-CN"]);
+    for (const prerequisite of tech.prerequisites) assert.ok(byId.has(prerequisite), "missing prerequisite: " + tech.id);
+    if (tech.researchType === "condition") {
+      assert.ok(tech.researchTrigger && typeof tech.researchTrigger.type === "string");
+    } else {
+      assert.ok(tech.timeSeconds > 0);
+      assert.ok(tech.unitCount > 0);
+      assert.ok(Array.isArray(tech.sciencePacks) && tech.sciencePacks.length > 0);
+    }
+  }
+  assert.equal(baseGameDataset.technologies.filter(tech => tech.researchType === "condition").length, 5);
+  assert.equal(baseGameDataset.technologies.filter(tech => tech.researchType !== "condition").length, 91);
+  assert.equal(baseGameDataset.provenance.permissionStatus, "pending");
+  assert.equal(baseGameDataset.provenance.localeStatus, "draft");
+}]);
+
 for (const [name, fn] of cases) { fn(); }
 console.log(JSON.stringify({ status: "passed", checks: cases.length, names: cases.map(x => x[0]) }, null, 2));
