@@ -30,6 +30,7 @@
     if (!isRealDate(p.retrievedAt)) fail("provenance.retrievedAt must be a real YYYY-MM-DD date");
     if (p.permissionStatus !== "approved" && !(opts.allowTestFixture === true && p.permissionStatus === "test-fixture")) fail("Dataset is blocked until permissionStatus is approved");
     if (p.permissionStatus === "approved" && (typeof p.permissionReference !== "string" || !p.permissionReference.trim())) fail("Approved datasets require provenance.permissionReference");
+    if (p.localeStatus !== "verified" && !(opts.allowTestFixture === true && p.permissionStatus === "test-fixture")) fail("Dataset is blocked until localeStatus is verified");
     if (!Array.isArray(input.technologies)) fail("technologies must be an array");
     const byId = new Map();
     const restrictedCategories = new Set(["combat", "military", "weapon", "weapons"]);
@@ -95,7 +96,7 @@
       visited.add(id);
     }
     for (const id of byId.keys()) visit(id);
-    return Object.freeze({ valid: true, edition: input.edition, gameVersion: input.gameVersion, technologyCount: input.technologies.length, permissionStatus: p.permissionStatus });
+    return Object.freeze({ valid: true, edition: input.edition, gameVersion: input.gameVersion, technologyCount: input.technologies.length, permissionStatus: p.permissionStatus, localeStatus: p.localeStatus || "unverified" });
   }
   const api = Object.freeze({ validate, locales: LOCALES.slice() });
   root.FactorioResearchData = api;
