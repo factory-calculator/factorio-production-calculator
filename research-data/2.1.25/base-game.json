@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "edition": "base",
+  "gameVersion": "2.1.25",
+  "provenance": {
+    "sourceName": "Wube Factorio data (tag 2.1.25)",
+    "sourceUrl": "https://github.com/wube/factorio-data/tree/2.1.25/base/prototypes",
+    "sourceRevision": "5c03eaa19ce840f4ab2d756934e45a5639826b99",
+    "retrievedAt": "2026-12-07",
+    "permissionStatus": "pending",
+    "attribution": "Source revision pinned to the Factorio 2.1.25 release tag. Only manually reviewed, non-combat research may be normalized into this file."
+  },
+  "technologies": []
+}
