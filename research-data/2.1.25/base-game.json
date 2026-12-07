@@ -8,7 +8,127 @@
     "sourceRevision": "5c03eaa19ce840f4ab2d756934e45a5639826b99",
     "retrievedAt": "2026-12-07",
     "permissionStatus": "pending",
-    "attribution": "Source revision pinned to the Factorio 2.1.25 release tag. Only manually reviewed, non-combat research may be normalized into this file."
+    "attribution": "Starter intake only. Six non-combat Base Game technologies were normalized from the pinned 2.1.25 source. Localized names are draft translations pending verification against the permitted locale files. This is not a complete or loadable dataset."
   },
-  "technologies": []
+  "technologies": [
+    {
+      "id": "steam-power",
+      "name": {
+        "ja": "蒸気動力",
+        "en": "Steam power",
+        "zh-CN": "蒸汽动力"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [],
+      "researchType": "condition",
+      "researchTrigger": {
+        "type": "craft-item",
+        "item": "iron-plate",
+        "count": 50
+      }
+    },
+    {
+      "id": "electronics",
+      "name": {
+        "ja": "電子工学",
+        "en": "Electronics",
+        "zh-CN": "电子学"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [],
+      "researchType": "condition",
+      "researchTrigger": {
+        "type": "craft-item",
+        "item": "copper-plate",
+        "count": 10
+      }
+    },
+    {
+      "id": "automation-science-pack",
+      "name": {
+        "ja": "自動化サイエンスパック",
+        "en": "Automation science pack",
+        "zh-CN": "自动化科技包"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "steam-power",
+        "electronics"
+      ],
+      "researchType": "condition",
+      "researchTrigger": {
+        "type": "craft-item",
+        "item": "lab"
+      }
+    },
+    {
+      "id": "electric-mining-drill",
+      "name": {
+        "ja": "電動掘削機",
+        "en": "Electric mining drill",
+        "zh-CN": "电力采矿机"
+      },
+      "category": "mining",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-science-pack"
+      ],
+      "timeSeconds": 10,
+      "unitCount": 25,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "repair-pack",
+      "name": {
+        "ja": "リペアキット",
+        "en": "Repair pack",
+        "zh-CN": "修理包"
+      },
+      "category": "maintenance",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-science-pack"
+      ],
+      "timeSeconds": 10,
+      "unitCount": 25,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "name": {
+        "ja": "レーダー",
+        "en": "Radar",
+        "zh-CN": "雷达"
+      },
+      "category": "infrastructure",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-science-pack"
+      ],
+      "timeSeconds": 10,
+      "unitCount": 20,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    }
+  ]
 }
