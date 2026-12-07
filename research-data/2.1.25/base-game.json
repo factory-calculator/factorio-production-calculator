@@ -8,7 +8,8 @@
     "sourceRevision": "5c03eaa19ce840f4ab2d756934e45a5639826b99",
     "retrievedAt": "2026-12-07",
     "permissionStatus": "pending",
-    "attribution": "Starter intake only. Thirteen non-combat Base Game technology records were normalized from the pinned 2.1.25 source. Localized names are draft translations pending verification against permitted locale files. This is not a complete or loadable dataset."
+    "attribution": "Starter intake only. Thirteen non-combat Base Game technology records were normalized from the pinned 2.1.25 source. Localized names are draft translations pending verification against permitted locale files. This is not a complete or loadable dataset. Locale status is draft; production validation must reject this dataset until all three names are verified.",
+    "localeStatus": "draft"
   },
   "technologies": [
     {
