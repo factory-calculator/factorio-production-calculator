@@ -9,14 +9,14 @@
     "retrievedAt": "2026-12-07",
     "permissionStatus": "pending",
     "localeStatus": "draft",
-    "attribution": "Base Game technology definitions normalized from the pinned Wube factorio-data 2.1.25 source. This dataset includes only the reviewed non-combat technology set whose prerequisite closure is also non-combat. Excluded categories and dependent records are intentionally omitted. Japanese, English, and Simplified Chinese names are draft translations and have not been verified against the permitted locale files. Source-use permission reference is not yet recorded; production validation must continue to reject this dataset until permission and all locale names are verified."
+    "attribution": "Base Game technology definitions normalized from the pinned Wube factorio-data 2.1.25 source. Includes 96 reviewed non-combat technologies whose prerequisite chains are also within the reviewed non-combat set (5 trigger-based research entries and 91 science-based entries). Excluded categories and dependent records are intentionally omitted. Japanese, English, and Simplified Chinese names are draft translations, not verified against the permitted locale files. Source-use permission reference is not yet recorded; production validation must continue to reject this dataset until permission and all locale names are verified."
   },
   "technologies": [
     {
       "id": "steam-power",
       "name": {
         "ja": "蒸気動力",
-        "en": "Steam Power",
+        "en": "Steam power",
         "zh-CN": "蒸汽动力"
       },
       "category": "power",
@@ -50,8 +50,8 @@
       "id": "automation-science-pack",
       "name": {
         "ja": "自動化サイエンスパック",
-        "en": "Automation Science Pack",
-        "zh-CN": "自动化科技科技包"
+        "en": "Automation science pack",
+        "zh-CN": "自动化科技包"
       },
       "category": "research",
       "policyReview": "approved",
@@ -68,9 +68,9 @@
     {
       "id": "electric-mining-drill",
       "name": {
-        "ja": "電力採掘掘削機",
-        "en": "Electric Mining Drill",
-        "zh-CN": "电力采矿采矿机"
+        "ja": "電動掘削機",
+        "en": "Electric mining drill",
+        "zh-CN": "电力采矿机"
       },
       "category": "power",
       "policyReview": "approved",
@@ -91,9 +91,9 @@
     {
       "id": "repair-pack",
       "name": {
-        "ja": "修理パック",
-        "en": "Repair Pack",
-        "zh-CN": "维修科技包"
+        "ja": "リペアパック",
+        "en": "Repair pack",
+        "zh-CN": "修理包"
       },
       "category": "infrastructure",
       "policyReview": "approved",
@@ -138,7 +138,7 @@
       "id": "bulk-inserter",
       "name": {
         "ja": "バルクインサーター",
-        "en": "Bulk Inserter",
+        "en": "Bulk inserter",
         "zh-CN": "集装机械臂"
       },
       "category": "logistics",
@@ -166,9 +166,9 @@
     {
       "id": "inserter-capacity-bonus-1",
       "name": {
-        "ja": "インサーター容量ボーナス1",
-        "en": "Inserter Capacity Bonus 1",
-        "zh-CN": "机械臂容量加成1"
+        "ja": "インサーター容量ボーナス 1",
+        "en": "Inserter capacity bonus 1",
+        "zh-CN": "机械臂容量加成 1"
       },
       "category": "logistics",
       "policyReview": "approved",
@@ -193,9 +193,9 @@
     {
       "id": "inserter-capacity-bonus-2",
       "name": {
-        "ja": "インサーター容量ボーナス2",
-        "en": "Inserter Capacity Bonus 2",
-        "zh-CN": "机械臂容量加成2"
+        "ja": "インサーター容量ボーナス 2",
+        "en": "Inserter capacity bonus 2",
+        "zh-CN": "机械臂容量加成 2"
       },
       "category": "logistics",
       "policyReview": "approved",
@@ -220,9 +220,9 @@
     {
       "id": "inserter-capacity-bonus-3",
       "name": {
-        "ja": "インサーター容量ボーナス3",
-        "en": "Inserter Capacity Bonus 3",
-        "zh-CN": "机械臂容量加成3"
+        "ja": "インサーター容量ボーナス 3",
+        "en": "Inserter capacity bonus 3",
+        "zh-CN": "机械臂容量加成 3"
       },
       "category": "logistics",
       "policyReview": "approved",
@@ -252,9 +252,9 @@
     {
       "id": "inserter-capacity-bonus-4",
       "name": {
-        "ja": "インサーター容量ボーナス4",
-        "en": "Inserter Capacity Bonus 4",
-        "zh-CN": "机械臂容量加成4"
+        "ja": "インサーター容量ボーナス 4",
+        "en": "Inserter capacity bonus 4",
+        "zh-CN": "机械臂容量加成 4"
       },
       "category": "logistics",
       "policyReview": "approved",
@@ -288,9 +288,9 @@
     {
       "id": "inserter-capacity-bonus-5",
       "name": {
-        "ja": "インサーター容量ボーナス5",
-        "en": "Inserter Capacity Bonus 5",
-        "zh-CN": "机械臂容量加成5"
+        "ja": "インサーター容量ボーナス 5",
+        "en": "Inserter capacity bonus 5",
+        "zh-CN": "机械臂容量加成 5"
       },
       "category": "logistics",
       "policyReview": "approved",
@@ -323,9 +323,9 @@
     {
       "id": "inserter-capacity-bonus-6",
       "name": {
-        "ja": "インサーター容量ボーナス6",
-        "en": "Inserter Capacity Bonus 6",
-        "zh-CN": "机械臂容量加成6"
+        "ja": "インサーター容量ボーナス 6",
+        "en": "Inserter capacity bonus 6",
+        "zh-CN": "机械臂容量加成 6"
       },
       "category": "logistics",
       "policyReview": "approved",
@@ -358,9 +358,9 @@
     {
       "id": "inserter-capacity-bonus-7",
       "name": {
-        "ja": "インサーター容量ボーナス7",
-        "en": "Inserter Capacity Bonus 7",
-        "zh-CN": "机械臂容量加成7"
+        "ja": "インサーター容量ボーナス 7",
+        "en": "Inserter capacity bonus 7",
+        "zh-CN": "机械臂容量加成 7"
       },
       "category": "logistics",
       "policyReview": "approved",
@@ -421,9 +421,9 @@
     {
       "id": "automation-2",
       "name": {
-        "ja": "自動化2",
+        "ja": "自動化 2",
         "en": "Automation 2",
-        "zh-CN": "自动化2"
+        "zh-CN": "自动化 2"
       },
       "category": "production",
       "policyReview": "approved",
@@ -451,8 +451,8 @@
       "id": "logistic-science-pack",
       "name": {
         "ja": "物流サイエンスパック",
-        "en": "Logistic Science Pack",
-        "zh-CN": "物流科技科技包"
+        "en": "Logistic science pack",
+        "zh-CN": "物流科技包"
       },
       "category": "research",
       "policyReview": "approved",
@@ -473,8 +473,8 @@
     {
       "id": "steel-processing",
       "name": {
-        "ja": "鋼鉄加工",
-        "en": "Steel Processing",
+        "ja": "鉄鋼加工",
+        "en": "Steel processing",
         "zh-CN": "钢铁加工"
       },
       "category": "production",
@@ -497,7 +497,7 @@
       "id": "steel-axe",
       "name": {
         "ja": "鋼鉄の斧",
-        "en": "Steel Axe",
+        "en": "Steel axe",
         "zh-CN": "钢斧"
       },
       "category": "mining",
@@ -516,7 +516,7 @@
       "id": "fast-inserter",
       "name": {
         "ja": "高速インサーター",
-        "en": "Fast Inserter",
+        "en": "Fast inserter",
         "zh-CN": "高速机械臂"
       },
       "category": "logistics",
@@ -590,7 +590,7 @@
       "id": "automated-rail-transportation",
       "name": {
         "ja": "自動列車運行",
-        "en": "Automated Rail Transportation",
+        "en": "Automated rail transportation",
         "zh-CN": "自动铁路运输"
       },
       "category": "logistics",
@@ -668,7 +668,7 @@
       "id": "solar-energy",
       "name": {
         "ja": "太陽光発電",
-        "en": "Solar Energy",
+        "en": "Solar energy",
         "zh-CN": "太阳能发电"
       },
       "category": "power",
@@ -696,7 +696,7 @@
       "id": "research-speed-1",
       "name": {
         "ja": "研究速度 1",
-        "en": "Research Speed 1",
+        "en": "Research speed 1",
         "zh-CN": "研究速度 1"
       },
       "category": "automation",
@@ -723,7 +723,7 @@
       "id": "research-speed-2",
       "name": {
         "ja": "研究速度 2",
-        "en": "Research Speed 2",
+        "en": "Research speed 2",
         "zh-CN": "研究速度 2"
       },
       "category": "automation",
@@ -749,8 +749,8 @@
     {
       "id": "electric-energy-distribution-1",
       "name": {
-        "ja": "電力の配分 1",
-        "en": "Electric Energy Distribution 1",
+        "ja": "電力配分 1",
+        "en": "Electric energy distribution 1",
         "zh-CN": "电力分配 1"
       },
       "category": "power",
@@ -778,7 +778,7 @@
       "id": "advanced-material-processing",
       "name": {
         "ja": "発展的な製錬",
-        "en": "Advanced Material Processing",
+        "en": "Advanced material processing",
         "zh-CN": "高级材料加工"
       },
       "category": "production",
@@ -888,9 +888,9 @@
     {
       "id": "logistics-2",
       "name": {
-        "ja": "物流2",
+        "ja": "物流 2",
         "en": "Logistics 2",
-        "zh-CN": "物流2"
+        "zh-CN": "物流 2"
       },
       "category": "logistics",
       "policyReview": "approved",
@@ -944,8 +944,8 @@
       "id": "chemical-science-pack",
       "name": {
         "ja": "化学サイエンスパック",
-        "en": "Chemical Science Pack",
-        "zh-CN": "化学科技科技包"
+        "en": "Chemical science pack",
+        "zh-CN": "化学科技包"
       },
       "category": "research",
       "policyReview": "approved",
@@ -972,8 +972,8 @@
       "id": "production-science-pack",
       "name": {
         "ja": "生産サイエンスパック",
-        "en": "Production Science Pack",
-        "zh-CN": "生产科技科技包"
+        "en": "Production science pack",
+        "zh-CN": "生产科技包"
       },
       "category": "research",
       "policyReview": "approved",
@@ -1005,8 +1005,8 @@
       "id": "utility-science-pack",
       "name": {
         "ja": "ユーティリティサイエンスパック",
-        "en": "Utility Science Pack",
-        "zh-CN": "效用科技科技包"
+        "en": "Utility science pack",
+        "zh-CN": "效用科技包"
       },
       "category": "research",
       "policyReview": "approved",
@@ -1037,9 +1037,9 @@
     {
       "id": "automation-3",
       "name": {
-        "ja": "自動化3",
+        "ja": "自動化 3",
         "en": "Automation 3",
-        "zh-CN": "自动化3"
+        "zh-CN": "自动化 3"
       },
       "category": "production",
       "policyReview": "approved",
@@ -1074,9 +1074,9 @@
     {
       "id": "advanced-circuit",
       "name": {
-        "ja": "発展回路",
-        "en": "Advanced Circuit",
-        "zh-CN": "高级电路"
+        "ja": "発展基板",
+        "en": "Advanced circuit",
+        "zh-CN": "高级电路板"
       },
       "category": "automation",
       "policyReview": "approved",
@@ -1101,9 +1101,9 @@
     {
       "id": "processing-unit",
       "name": {
-        "ja": "加工ユニット",
-        "en": "Processing Unit",
-        "zh-CN": "加工单元"
+        "ja": "制御基板",
+        "en": "Processing unit",
+        "zh-CN": "处理器"
       },
       "category": "production",
       "policyReview": "approved",
@@ -1132,8 +1132,8 @@
     {
       "id": "fluid-wagon",
       "name": {
-        "ja": "流体貨車",
-        "en": "Fluid Wagon",
+        "ja": "液体貨車",
+        "en": "Fluid wagon",
         "zh-CN": "流体货车"
       },
       "category": "logistics",
@@ -1161,7 +1161,7 @@
       "id": "braking-force-1",
       "name": {
         "ja": "制動力 1",
-        "en": "Braking Force 1",
+        "en": "Braking force 1",
         "zh-CN": "制动力 1"
       },
       "category": "production",
@@ -1193,7 +1193,7 @@
       "id": "braking-force-2",
       "name": {
         "ja": "制動力 2",
-        "en": "Braking Force 2",
+        "en": "Braking force 2",
         "zh-CN": "制动力 2"
       },
       "category": "production",
@@ -1224,7 +1224,7 @@
       "id": "braking-force-3",
       "name": {
         "ja": "制動力 3",
-        "en": "Braking Force 3",
+        "en": "Braking force 3",
         "zh-CN": "制动力 3"
       },
       "category": "production",
@@ -1260,7 +1260,7 @@
       "id": "braking-force-4",
       "name": {
         "ja": "制動力 4",
-        "en": "Braking Force 4",
+        "en": "Braking force 4",
         "zh-CN": "制动力 4"
       },
       "category": "production",
@@ -1295,7 +1295,7 @@
       "id": "braking-force-5",
       "name": {
         "ja": "制動力 5",
-        "en": "Braking Force 5",
+        "en": "Braking force 5",
         "zh-CN": "制动力 5"
       },
       "category": "production",
@@ -1330,7 +1330,7 @@
       "id": "braking-force-6",
       "name": {
         "ja": "制動力 6",
-        "en": "Braking Force 6",
+        "en": "Braking force 6",
         "zh-CN": "制动力 6"
       },
       "category": "production",
@@ -1370,7 +1370,7 @@
       "id": "braking-force-7",
       "name": {
         "ja": "制動力 7",
-        "en": "Braking Force 7",
+        "en": "Braking force 7",
         "zh-CN": "制动力 7"
       },
       "category": "production",
@@ -1408,9 +1408,9 @@
     {
       "id": "logistics-3",
       "name": {
-        "ja": "物流3",
+        "ja": "物流 3",
         "en": "Logistics 3",
-        "zh-CN": "物流3"
+        "zh-CN": "物流 3"
       },
       "category": "logistics",
       "policyReview": "approved",
@@ -1477,7 +1477,7 @@
       "id": "low-density-structure",
       "name": {
         "ja": "低密度構造材",
-        "en": "Low Density Structure",
+        "en": "Low-density structure",
         "zh-CN": "低密度结构"
       },
       "category": "production",
@@ -1509,7 +1509,7 @@
       "id": "research-speed-3",
       "name": {
         "ja": "研究速度 3",
-        "en": "Research Speed 3",
+        "en": "Research speed 3",
         "zh-CN": "研究速度 3"
       },
       "category": "automation",
@@ -1541,7 +1541,7 @@
       "id": "research-speed-4",
       "name": {
         "ja": "研究速度 4",
-        "en": "Research Speed 4",
+        "en": "Research speed 4",
         "zh-CN": "研究速度 4"
       },
       "category": "automation",
@@ -1572,7 +1572,7 @@
       "id": "research-speed-5",
       "name": {
         "ja": "研究速度 5",
-        "en": "Research Speed 5",
+        "en": "Research speed 5",
         "zh-CN": "研究速度 5"
       },
       "category": "automation",
@@ -1608,7 +1608,7 @@
       "id": "research-speed-6",
       "name": {
         "ja": "研究速度 6",
-        "en": "Research Speed 6",
+        "en": "Research speed 6",
         "zh-CN": "研究速度 6"
       },
       "category": "automation",
@@ -1647,8 +1647,8 @@
     {
       "id": "electric-energy-distribution-2",
       "name": {
-        "ja": "電力の配分 2",
-        "en": "Electric Energy Distribution 2",
+        "ja": "電力配分 2",
+        "en": "Electric energy distribution 2",
         "zh-CN": "电力分配 2"
       },
       "category": "power",
@@ -1680,7 +1680,7 @@
       "id": "electric-energy-accumulators",
       "name": {
         "ja": "蓄電設備",
-        "en": "Electric Energy Accumulators",
+        "en": "Electric energy accumulators",
         "zh-CN": "电能储存"
       },
       "category": "power",
@@ -1707,9 +1707,9 @@
     {
       "id": "advanced-material-processing-2",
       "name": {
-        "ja": "発展素材加工2",
-        "en": "Advanced Material Processing 2",
-        "zh-CN": "高级材料加工2"
+        "ja": "発展的な製錬 2",
+        "en": "Advanced material processing 2",
+        "zh-CN": "高级材料加工 2"
       },
       "category": "production",
       "policyReview": "approved",
@@ -1740,7 +1740,7 @@
       "id": "effect-transmission",
       "name": {
         "ja": "効果伝播",
-        "en": "Effect Transmission",
+        "en": "Effect transmission",
         "zh-CN": "效果传递"
       },
       "category": "production",
@@ -1806,9 +1806,9 @@
     {
       "id": "electric-engine",
       "name": {
-        "ja": "電力エンジン",
-        "en": "Electric Engine",
-        "zh-CN": "电力引擎"
+        "ja": "電気エンジン",
+        "en": "Electric engine",
+        "zh-CN": "电动引擎"
       },
       "category": "power",
       "policyReview": "approved",
@@ -1865,7 +1865,7 @@
       "id": "construction-robotics",
       "name": {
         "ja": "建設ロボット工学",
-        "en": "Construction Robotics",
+        "en": "Construction robotics",
         "zh-CN": "建设机器人技术"
       },
       "category": "automation",
@@ -1896,7 +1896,7 @@
       "id": "logistic-robotics",
       "name": {
         "ja": "物流ロボット工学",
-        "en": "Logistic Robotics",
+        "en": "Logistic robotics",
         "zh-CN": "物流机器人技术"
       },
       "category": "logistics",
@@ -1927,7 +1927,7 @@
       "id": "logistic-system",
       "name": {
         "ja": "物流システム",
-        "en": "Logistic System",
+        "en": "Logistic system",
         "zh-CN": "物流系统"
       },
       "category": "logistics",
@@ -1963,7 +1963,7 @@
       "id": "worker-robots-speed-1",
       "name": {
         "ja": "作業用ロボット速度 1",
-        "en": "Worker Robots Speed 1",
+        "en": "Worker robot speed 1",
         "zh-CN": "工作机器人速度 1"
       },
       "category": "automation",
@@ -1994,7 +1994,7 @@
       "id": "worker-robots-speed-2",
       "name": {
         "ja": "作業用ロボット速度 2",
-        "en": "Worker Robots Speed 2",
+        "en": "Worker robot speed 2",
         "zh-CN": "工作机器人速度 2"
       },
       "category": "automation",
@@ -2025,7 +2025,7 @@
       "id": "worker-robots-speed-3",
       "name": {
         "ja": "作業用ロボット速度 3",
-        "en": "Worker Robots Speed 3",
+        "en": "Worker robot speed 3",
         "zh-CN": "工作机器人速度 3"
       },
       "category": "automation",
@@ -2061,7 +2061,7 @@
       "id": "worker-robots-speed-4",
       "name": {
         "ja": "作業用ロボット速度 4",
-        "en": "Worker Robots Speed 4",
+        "en": "Worker robot speed 4",
         "zh-CN": "工作机器人速度 4"
       },
       "category": "automation",
@@ -2096,7 +2096,7 @@
       "id": "worker-robots-speed-5",
       "name": {
         "ja": "作業用ロボット速度 5",
-        "en": "Worker Robots Speed 5",
+        "en": "Worker robot speed 5",
         "zh-CN": "工作机器人速度 5"
       },
       "category": "automation",
@@ -2136,7 +2136,7 @@
       "id": "worker-robots-storage-1",
       "name": {
         "ja": "作業用ロボット容量 1",
-        "en": "Worker Robots Storage 1",
+        "en": "Worker robot storage 1",
         "zh-CN": "工作机器人容量 1"
       },
       "category": "automation",
@@ -2167,7 +2167,7 @@
       "id": "worker-robots-storage-2",
       "name": {
         "ja": "作業用ロボット容量 2",
-        "en": "Worker Robots Storage 2",
+        "en": "Worker robot storage 2",
         "zh-CN": "工作机器人容量 2"
       },
       "category": "automation",
@@ -2203,7 +2203,7 @@
       "id": "worker-robots-storage-3",
       "name": {
         "ja": "作業用ロボット容量 3",
-        "en": "Worker Robots Storage 3",
+        "en": "Worker robot storage 3",
         "zh-CN": "工作机器人容量 3"
       },
       "category": "automation",
@@ -2243,7 +2243,7 @@
       "id": "fluid-handling",
       "name": {
         "ja": "流体処理",
-        "en": "Fluid Handling",
+        "en": "Fluid handling",
         "zh-CN": "流体处理"
       },
       "category": "power",
@@ -2271,7 +2271,7 @@
       "id": "oil-gathering",
       "name": {
         "ja": "原油採掘",
-        "en": "Oil Gathering",
+        "en": "Oil gathering",
         "zh-CN": "原油开采"
       },
       "category": "power",
@@ -2298,7 +2298,7 @@
       "id": "oil-processing",
       "name": {
         "ja": "原油処理",
-        "en": "Oil Processing",
+        "en": "Oil processing",
         "zh-CN": "原油加工"
       },
       "category": "power",
@@ -2318,7 +2318,7 @@
       "id": "advanced-oil-processing",
       "name": {
         "ja": "発展的な原油処理",
-        "en": "Advanced Oil Processing",
+        "en": "Advanced oil processing",
         "zh-CN": "高级原油加工"
       },
       "category": "power",
@@ -2349,7 +2349,7 @@
       "id": "coal-liquefaction",
       "name": {
         "ja": "石炭液化",
-        "en": "Coal Liquefaction",
+        "en": "Coal liquefaction",
         "zh-CN": "煤炭液化"
       },
       "category": "power",
@@ -2384,9 +2384,9 @@
     {
       "id": "sulfur-processing",
       "name": {
-        "ja": "硫黄加工",
-        "en": "Sulfur Processing",
-        "zh-CN": "硫加工"
+        "ja": "硫黄処理",
+        "en": "Sulfur processing",
+        "zh-CN": "硫处理"
       },
       "category": "power",
       "policyReview": "approved",
@@ -2466,7 +2466,7 @@
       "id": "speed-module",
       "name": {
         "ja": "速度モジュール",
-        "en": "Speed Module",
+        "en": "Speed module",
         "zh-CN": "速度模块"
       },
       "category": "production",
@@ -2492,9 +2492,9 @@
     {
       "id": "speed-module-2",
       "name": {
-        "ja": "速度モジュール2",
-        "en": "Speed Module 2",
-        "zh-CN": "速度模块2"
+        "ja": "速度モジュール 2",
+        "en": "Speed module 2",
+        "zh-CN": "速度模块 2"
       },
       "category": "production",
       "policyReview": "approved",
@@ -2524,9 +2524,9 @@
     {
       "id": "speed-module-3",
       "name": {
-        "ja": "速度モジュール3",
-        "en": "Speed Module 3",
-        "zh-CN": "速度模块3"
+        "ja": "速度モジュール 3",
+        "en": "Speed module 3",
+        "zh-CN": "速度模块 3"
       },
       "category": "production",
       "policyReview": "approved",
@@ -2561,7 +2561,7 @@
       "id": "productivity-module",
       "name": {
         "ja": "生産性モジュール",
-        "en": "Productivity Module",
+        "en": "Productivity module",
         "zh-CN": "产能模块"
       },
       "category": "mining",
@@ -2587,9 +2587,9 @@
     {
       "id": "productivity-module-2",
       "name": {
-        "ja": "生産性モジュール2",
-        "en": "Productivity Module 2",
-        "zh-CN": "产能模块2"
+        "ja": "生産性モジュール 2",
+        "en": "Productivity module 2",
+        "zh-CN": "产能模块 2"
       },
       "category": "mining",
       "policyReview": "approved",
@@ -2619,9 +2619,9 @@
     {
       "id": "productivity-module-3",
       "name": {
-        "ja": "生産性モジュール3",
-        "en": "Productivity Module 3",
-        "zh-CN": "产能模块3"
+        "ja": "生産性モジュール 3",
+        "en": "Productivity module 3",
+        "zh-CN": "产能模块 3"
       },
       "category": "mining",
       "policyReview": "approved",
@@ -2656,7 +2656,7 @@
       "id": "efficiency-module",
       "name": {
         "ja": "効率モジュール",
-        "en": "Efficiency Module",
+        "en": "Efficiency module",
         "zh-CN": "效率模块"
       },
       "category": "production",
@@ -2682,9 +2682,9 @@
     {
       "id": "efficiency-module-2",
       "name": {
-        "ja": "効率モジュール2",
-        "en": "Efficiency Module 2",
-        "zh-CN": "效率模块2"
+        "ja": "効率モジュール 2",
+        "en": "Efficiency module 2",
+        "zh-CN": "效率模块 2"
       },
       "category": "production",
       "policyReview": "approved",
@@ -2714,9 +2714,9 @@
     {
       "id": "efficiency-module-3",
       "name": {
-        "ja": "効率モジュール3",
-        "en": "Efficiency Module 3",
-        "zh-CN": "效率模块3"
+        "ja": "効率モジュール 3",
+        "en": "Efficiency module 3",
+        "zh-CN": "效率模块 3"
       },
       "category": "production",
       "policyReview": "approved",
@@ -2751,7 +2751,7 @@
       "id": "mining-productivity-1",
       "name": {
         "ja": "採掘生産性 1",
-        "en": "Mining Productivity 1",
+        "en": "Mining productivity 1",
         "zh-CN": "采矿产能 1"
       },
       "category": "mining",
@@ -2778,7 +2778,7 @@
       "id": "mining-productivity-2",
       "name": {
         "ja": "採掘生産性 2",
-        "en": "Mining Productivity 2",
+        "en": "Mining productivity 2",
         "zh-CN": "采矿产能 2"
       },
       "category": "mining",
@@ -2810,7 +2810,7 @@
       "id": "mining-productivity-3",
       "name": {
         "ja": "採掘生産性 3",
-        "en": "Mining Productivity 3",
+        "en": "Mining productivity 3",
         "zh-CN": "采矿产能 3"
       },
       "category": "mining",
@@ -2851,7 +2851,7 @@
       "id": "circuit-network",
       "name": {
         "ja": "回路ネットワーク",
-        "en": "Circuit Network",
+        "en": "Circuit network",
         "zh-CN": "电路网络"
       },
       "category": "automation",
@@ -2878,7 +2878,7 @@
       "id": "advanced-combinators",
       "name": {
         "ja": "高度な演算器",
-        "en": "Advanced Combinators",
+        "en": "Advanced combinators",
         "zh-CN": "高级组合器"
       },
       "category": "automation",
