@@ -10,7 +10,8 @@ const valid = {
     sourceName: "Synthetic test fixture",
     sourceUrl: "https://example.invalid/test-fixture",
     retrievedAt: "2026-11-22",
-    permissionStatus: "test-fixture"
+    permissionStatus: "test-fixture",
+    localeStatus: "verified"
   },
   technologies: [{
     id: "fixture-tech",
@@ -56,6 +57,15 @@ const cases = [
     copy.provenance.permissionStatus = "pending";
     assert.throws(() => intake.validate(copy), /permissionStatus/);
   }],
+  ["production datasets require verified locale names", () => {
+    const copy = structuredClone(valid);
+    copy.provenance.permissionStatus = "approved";
+    copy.provenance.permissionReference = "Documented permission";
+    copy.provenance.localeStatus = "draft";
+    assert.throws(() => intake.validate(copy), /localeStatus/);
+    copy.provenance.localeStatus = "verified";
+    assert.equal(intake.validate(copy).localeStatus, "verified");
+  }],
   ["all three localized names are required", () => {
     const copy = structuredClone(valid);
     delete copy.technologies[0].name["zh-CN"];
@@ -74,6 +84,8 @@ const cases = [
     copy.provenance.permissionStatus = "approved";
     assert.throws(() => intake.validate(copy), /permissionReference/);
     copy.provenance.permissionReference = "Written permission email, 2026-11-24";
+    assert.throws(() => intake.validate(copy), /localeStatus/);
+    copy.provenance.localeStatus = "verified";
     assert.equal(intake.validate(copy).permissionStatus, "approved");
   }],
   ["invalid calendar dates and malformed HTTPS URLs are rejected", () => {
