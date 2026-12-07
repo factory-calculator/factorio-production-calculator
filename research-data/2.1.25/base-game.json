@@ -8,7 +8,7 @@
     "sourceRevision": "5c03eaa19ce840f4ab2d756934e45a5639826b99",
     "retrievedAt": "2026-12-07",
     "permissionStatus": "pending",
-    "attribution": "Starter intake only. Six non-combat Base Game technologies were normalized from the pinned 2.1.25 source. Localized names are draft translations pending verification against the permitted locale files. This is not a complete or loadable dataset."
+    "attribution": "Starter intake only. Thirteen non-combat Base Game technology records were normalized from the pinned 2.1.25 source. Localized names are draft translations pending verification against permitted locale files. This is not a complete or loadable dataset."
   },
   "technologies": [
     {
@@ -126,6 +126,175 @@
       "sciencePacks": [
         {
           "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "steel-processing",
+      "name": {
+        "ja": "鉄鋼業",
+        "en": "Steel processing",
+        "zh-CN": "钢铁冶炼"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-science-pack"
+      ],
+      "timeSeconds": 5,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "name": {
+        "ja": "自動化",
+        "en": "Automation",
+        "zh-CN": "自动化"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-science-pack"
+      ],
+      "timeSeconds": 10,
+      "unitCount": 10,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "logistic-science-pack",
+      "name": {
+        "ja": "物流サイエンスパック",
+        "en": "Logistic science pack",
+        "zh-CN": "物流科技包"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-science-pack"
+      ],
+      "timeSeconds": 5,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "fast-inserter",
+      "name": {
+        "ja": "高速インサーター",
+        "en": "Fast inserter",
+        "zh-CN": "高速机械臂"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-science-pack"
+      ],
+      "timeSeconds": 15,
+      "unitCount": 30,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "advanced-material-processing",
+      "name": {
+        "ja": "発展的な製錬",
+        "en": "Advanced material processing",
+        "zh-CN": "高级材料加工"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "steel-processing",
+        "logistic-science-pack"
+      ],
+      "timeSeconds": 30,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "electric-energy-distribution-1",
+      "name": {
+        "ja": "電力の配分 1",
+        "en": "Electric energy distribution 1",
+        "zh-CN": "电力分配 1"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "steel-processing",
+        "logistic-science-pack"
+      ],
+      "timeSeconds": 30,
+      "unitCount": 120,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": {
+        "ja": "エンジン",
+        "en": "Engine",
+        "zh-CN": "发动机"
+      },
+      "category": "transport",
+      "policyReview": "approved",
+      "prerequisites": [
+        "steel-processing",
+        "logistic-science-pack"
+      ],
+      "timeSeconds": 15,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
           "amountPerUnit": 1
         }
       ]
