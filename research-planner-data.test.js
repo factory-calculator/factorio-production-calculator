@@ -82,6 +82,7 @@ const cases = [
   ["approved data must include a permission reference", () => {
     const copy = structuredClone(valid);
     copy.provenance.permissionStatus = "approved";
+    copy.provenance.localeStatus = "draft";
     assert.throws(() => intake.validate(copy), /permissionReference/);
     copy.provenance.permissionReference = "Written permission email, 2026-11-24";
     assert.throws(() => intake.validate(copy), /localeStatus/);
