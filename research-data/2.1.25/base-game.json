@@ -8,15 +8,15 @@
     "sourceRevision": "5c03eaa19ce840f4ab2d756934e45a5639826b99",
     "retrievedAt": "2026-12-07",
     "permissionStatus": "pending",
-    "attribution": "Starter intake only. Thirteen non-combat Base Game technology records were normalized from the pinned 2.1.25 source. Localized names are draft translations pending verification against permitted locale files. This is not a complete or loadable dataset. Locale status is draft; production validation must reject this dataset until all three names are verified.",
-    "localeStatus": "draft"
+    "localeStatus": "draft",
+    "attribution": "Base Game technology definitions normalized from the pinned Wube factorio-data 2.1.25 source. This dataset includes only the reviewed non-combat technology set whose prerequisite closure is also non-combat. Excluded categories and dependent records are intentionally omitted. Japanese, English, and Simplified Chinese names are draft translations and have not been verified against the permitted locale files. Source-use permission reference is not yet recorded; production validation must continue to reject this dataset until permission and all locale names are verified."
   },
   "technologies": [
     {
       "id": "steam-power",
       "name": {
         "ja": "蒸気動力",
-        "en": "Steam power",
+        "en": "Steam Power",
         "zh-CN": "蒸汽动力"
       },
       "category": "power",
@@ -50,10 +50,10 @@
       "id": "automation-science-pack",
       "name": {
         "ja": "自動化サイエンスパック",
-        "en": "Automation science pack",
-        "zh-CN": "自动化科技包"
+        "en": "Automation Science Pack",
+        "zh-CN": "自动化科技科技包"
       },
-      "category": "production",
+      "category": "research",
       "policyReview": "approved",
       "prerequisites": [
         "steam-power",
@@ -68,15 +68,16 @@
     {
       "id": "electric-mining-drill",
       "name": {
-        "ja": "電動掘削機",
-        "en": "Electric mining drill",
-        "zh-CN": "电力采矿机"
+        "ja": "電力採掘掘削機",
+        "en": "Electric Mining Drill",
+        "zh-CN": "电力采矿采矿机"
       },
-      "category": "mining",
+      "category": "power",
       "policyReview": "approved",
       "prerequisites": [
         "automation-science-pack"
       ],
+      "researchType": "science",
       "timeSeconds": 10,
       "unitCount": 25,
       "maxLevel": 1,
@@ -90,15 +91,16 @@
     {
       "id": "repair-pack",
       "name": {
-        "ja": "リペアキット",
-        "en": "Repair pack",
-        "zh-CN": "修理包"
+        "ja": "修理パック",
+        "en": "Repair Pack",
+        "zh-CN": "维修科技包"
       },
-      "category": "maintenance",
+      "category": "infrastructure",
       "policyReview": "approved",
       "prerequisites": [
         "automation-science-pack"
       ],
+      "researchType": "science",
       "timeSeconds": 10,
       "unitCount": 25,
       "maxLevel": 1,
@@ -121,6 +123,7 @@
       "prerequisites": [
         "automation-science-pack"
       ],
+      "researchType": "science",
       "timeSeconds": 10,
       "unitCount": 20,
       "maxLevel": 1,
@@ -132,23 +135,262 @@
       ]
     },
     {
-      "id": "steel-processing",
+      "id": "bulk-inserter",
       "name": {
-        "ja": "鉄鋼業",
-        "en": "Steel processing",
-        "zh-CN": "钢铁冶炼"
+        "ja": "バルクインサーター",
+        "en": "Bulk Inserter",
+        "zh-CN": "集装机械臂"
       },
-      "category": "production",
+      "category": "logistics",
       "policyReview": "approved",
       "prerequisites": [
-        "automation-science-pack"
+        "fast-inserter",
+        "logistics-2",
+        "advanced-circuit"
       ],
-      "timeSeconds": 5,
-      "unitCount": 50,
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 150,
       "maxLevel": 1,
       "sciencePacks": [
         {
           "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "inserter-capacity-bonus-1",
+      "name": {
+        "ja": "インサーター容量ボーナス1",
+        "en": "Inserter Capacity Bonus 1",
+        "zh-CN": "机械臂容量加成1"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "bulk-inserter"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 200,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "inserter-capacity-bonus-2",
+      "name": {
+        "ja": "インサーター容量ボーナス2",
+        "en": "Inserter Capacity Bonus 2",
+        "zh-CN": "机械臂容量加成2"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "inserter-capacity-bonus-1"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 250,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "inserter-capacity-bonus-3",
+      "name": {
+        "ja": "インサーター容量ボーナス3",
+        "en": "Inserter Capacity Bonus 3",
+        "zh-CN": "机械臂容量加成3"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "inserter-capacity-bonus-2",
+        "chemical-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 250,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "inserter-capacity-bonus-4",
+      "name": {
+        "ja": "インサーター容量ボーナス4",
+        "en": "Inserter Capacity Bonus 4",
+        "zh-CN": "机械臂容量加成4"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "inserter-capacity-bonus-3",
+        "production-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 250,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "inserter-capacity-bonus-5",
+      "name": {
+        "ja": "インサーター容量ボーナス5",
+        "en": "Inserter Capacity Bonus 5",
+        "zh-CN": "机械臂容量加成5"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "inserter-capacity-bonus-4"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 300,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "inserter-capacity-bonus-6",
+      "name": {
+        "ja": "インサーター容量ボーナス6",
+        "en": "Inserter Capacity Bonus 6",
+        "zh-CN": "机械臂容量加成6"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "inserter-capacity-bonus-5"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 400,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "inserter-capacity-bonus-7",
+      "name": {
+        "ja": "インサーター容量ボーナス7",
+        "en": "Inserter Capacity Bonus 7",
+        "zh-CN": "机械臂容量加成7"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "inserter-capacity-bonus-6",
+        "utility-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 600,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
           "amountPerUnit": 1
         }
       ]
@@ -165,6 +407,7 @@
       "prerequisites": [
         "automation-science-pack"
       ],
+      "researchType": "science",
       "timeSeconds": 10,
       "unitCount": 10,
       "maxLevel": 1,
@@ -176,17 +419,47 @@
       ]
     },
     {
-      "id": "logistic-science-pack",
+      "id": "automation-2",
       "name": {
-        "ja": "物流サイエンスパック",
-        "en": "Logistic science pack",
-        "zh-CN": "物流科技包"
+        "ja": "自動化2",
+        "en": "Automation 2",
+        "zh-CN": "自动化2"
       },
       "category": "production",
       "policyReview": "approved",
       "prerequisites": [
+        "automation",
+        "steel-processing",
+        "logistic-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 15,
+      "unitCount": 40,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "logistic-science-pack",
+      "name": {
+        "ja": "物流サイエンスパック",
+        "en": "Logistic Science Pack",
+        "zh-CN": "物流科技科技包"
+      },
+      "category": "research",
+      "policyReview": "approved",
+      "prerequisites": [
         "automation-science-pack"
       ],
+      "researchType": "science",
       "timeSeconds": 5,
       "unitCount": 75,
       "maxLevel": 1,
@@ -198,10 +471,52 @@
       ]
     },
     {
+      "id": "steel-processing",
+      "name": {
+        "ja": "鋼鉄加工",
+        "en": "Steel Processing",
+        "zh-CN": "钢铁加工"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 5,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "steel-axe",
+      "name": {
+        "ja": "鋼鉄の斧",
+        "en": "Steel Axe",
+        "zh-CN": "钢斧"
+      },
+      "category": "mining",
+      "policyReview": "approved",
+      "prerequisites": [
+        "steel-processing"
+      ],
+      "researchType": "condition",
+      "researchTrigger": {
+        "type": "craft-item",
+        "item": "steel-plate",
+        "count": 50
+      }
+    },
+    {
       "id": "fast-inserter",
       "name": {
         "ja": "高速インサーター",
-        "en": "Fast inserter",
+        "en": "Fast Inserter",
         "zh-CN": "高速机械臂"
       },
       "category": "logistics",
@@ -209,6 +524,7 @@
       "prerequisites": [
         "automation-science-pack"
       ],
+      "researchType": "science",
       "timeSeconds": 15,
       "unitCount": 30,
       "maxLevel": 1,
@@ -220,20 +536,204 @@
       ]
     },
     {
-      "id": "advanced-material-processing",
+      "id": "logistics",
       "name": {
-        "ja": "発展的な製錬",
-        "en": "Advanced material processing",
-        "zh-CN": "高级材料加工"
+        "ja": "物流",
+        "en": "Logistics",
+        "zh-CN": "物流"
       },
-      "category": "production",
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 15,
+      "unitCount": 20,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "railway",
+      "name": {
+        "ja": "鉄道",
+        "en": "Railway",
+        "zh-CN": "铁路"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "logistics-2",
+        "engine"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "automated-rail-transportation",
+      "name": {
+        "ja": "自動列車運行",
+        "en": "Automated Rail Transportation",
+        "zh-CN": "自动铁路运输"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "railway"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 200,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "automobilism",
+      "name": {
+        "ja": "自動車",
+        "en": "Automobilism",
+        "zh-CN": "汽车"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "logistics-2",
+        "engine"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "lamp",
+      "name": {
+        "ja": "ランプ",
+        "en": "Lamp",
+        "zh-CN": "灯"
+      },
+      "category": "infrastructure",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 15,
+      "unitCount": 10,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "solar-energy",
+      "name": {
+        "ja": "太陽光発電",
+        "en": "Solar Energy",
+        "zh-CN": "太阳能发电"
+      },
+      "category": "power",
       "policyReview": "approved",
       "prerequisites": [
         "steel-processing",
         "logistic-science-pack"
       ],
+      "researchType": "science",
       "timeSeconds": 30,
-      "unitCount": 75,
+      "unitCount": 250,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "research-speed-1",
+      "name": {
+        "ja": "研究速度 1",
+        "en": "Research Speed 1",
+        "zh-CN": "研究速度 1"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-2"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "research-speed-2",
+      "name": {
+        "ja": "研究速度 2",
+        "en": "Research Speed 2",
+        "zh-CN": "研究速度 2"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "research-speed-1"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 200,
       "maxLevel": 1,
       "sciencePacks": [
         {
@@ -250,7 +750,7 @@
       "id": "electric-energy-distribution-1",
       "name": {
         "ja": "電力の配分 1",
-        "en": "Electric energy distribution 1",
+        "en": "Electric Energy Distribution 1",
         "zh-CN": "电力分配 1"
       },
       "category": "power",
@@ -259,8 +759,65 @@
         "steel-processing",
         "logistic-science-pack"
       ],
+      "researchType": "science",
       "timeSeconds": 30,
       "unitCount": 120,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "advanced-material-processing",
+      "name": {
+        "ja": "発展的な製錬",
+        "en": "Advanced Material Processing",
+        "zh-CN": "高级材料加工"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "steel-processing",
+        "logistic-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "concrete",
+      "name": {
+        "ja": "コンクリート",
+        "en": "Concrete",
+        "zh-CN": "混凝土"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "advanced-material-processing",
+        "automation-2"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 250,
       "maxLevel": 1,
       "sciencePacks": [
         {
@@ -278,14 +835,15 @@
       "name": {
         "ja": "エンジン",
         "en": "Engine",
-        "zh-CN": "发动机"
+        "zh-CN": "引擎"
       },
-      "category": "transport",
+      "category": "production",
       "policyReview": "approved",
       "prerequisites": [
         "steel-processing",
         "logistic-science-pack"
       ],
+      "researchType": "science",
       "timeSeconds": 15,
       "unitCount": 100,
       "maxLevel": 1,
@@ -296,6 +854,2054 @@
         },
         {
           "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "landfill",
+      "name": {
+        "ja": "埋立地",
+        "en": "Landfill",
+        "zh-CN": "填海地"
+      },
+      "category": "infrastructure",
+      "policyReview": "approved",
+      "prerequisites": [
+        "logistic-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "logistics-2",
+      "name": {
+        "ja": "物流2",
+        "en": "Logistics 2",
+        "zh-CN": "物流2"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "logistics",
+        "logistic-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 200,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "toolbelt",
+      "name": {
+        "ja": "ツールベルト",
+        "en": "Toolbelt",
+        "zh-CN": "工具腰带"
+      },
+      "category": "infrastructure",
+      "policyReview": "approved",
+      "prerequisites": [
+        "logistic-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "chemical-science-pack",
+      "name": {
+        "ja": "化学サイエンスパック",
+        "en": "Chemical Science Pack",
+        "zh-CN": "化学科技科技包"
+      },
+      "category": "research",
+      "policyReview": "approved",
+      "prerequisites": [
+        "advanced-circuit",
+        "sulfur-processing"
+      ],
+      "researchType": "science",
+      "timeSeconds": 10,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "production-science-pack",
+      "name": {
+        "ja": "生産サイエンスパック",
+        "en": "Production Science Pack",
+        "zh-CN": "生产科技科技包"
+      },
+      "category": "research",
+      "policyReview": "approved",
+      "prerequisites": [
+        "productivity-module",
+        "advanced-material-processing-2",
+        "railway"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "utility-science-pack",
+      "name": {
+        "ja": "ユーティリティサイエンスパック",
+        "en": "Utility Science Pack",
+        "zh-CN": "效用科技科技包"
+      },
+      "category": "research",
+      "policyReview": "approved",
+      "prerequisites": [
+        "robotics",
+        "processing-unit",
+        "low-density-structure"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "automation-3",
+      "name": {
+        "ja": "自動化3",
+        "en": "Automation 3",
+        "zh-CN": "自动化3"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "speed-module",
+        "production-science-pack",
+        "electric-engine"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 150,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "advanced-circuit",
+      "name": {
+        "ja": "発展回路",
+        "en": "Advanced Circuit",
+        "zh-CN": "高级电路"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "plastics"
+      ],
+      "researchType": "science",
+      "timeSeconds": 15,
+      "unitCount": 200,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "processing-unit",
+      "name": {
+        "ja": "加工ユニット",
+        "en": "Processing Unit",
+        "zh-CN": "加工单元"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "chemical-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 300,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "fluid-wagon",
+      "name": {
+        "ja": "流体貨車",
+        "en": "Fluid Wagon",
+        "zh-CN": "流体货车"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "railway",
+        "fluid-handling"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 200,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "braking-force-1",
+      "name": {
+        "ja": "制動力 1",
+        "en": "Braking Force 1",
+        "zh-CN": "制动力 1"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "railway",
+        "chemical-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "braking-force-2",
+      "name": {
+        "ja": "制動力 2",
+        "en": "Braking Force 2",
+        "zh-CN": "制动力 2"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "braking-force-1"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 200,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "braking-force-3",
+      "name": {
+        "ja": "制動力 3",
+        "en": "Braking Force 3",
+        "zh-CN": "制动力 3"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "braking-force-2",
+        "production-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 250,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "braking-force-4",
+      "name": {
+        "ja": "制動力 4",
+        "en": "Braking Force 4",
+        "zh-CN": "制动力 4"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "braking-force-3"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 350,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "braking-force-5",
+      "name": {
+        "ja": "制動力 5",
+        "en": "Braking Force 5",
+        "zh-CN": "制动力 5"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "braking-force-4"
+      ],
+      "researchType": "science",
+      "timeSeconds": 35,
+      "unitCount": 450,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "braking-force-6",
+      "name": {
+        "ja": "制動力 6",
+        "en": "Braking Force 6",
+        "zh-CN": "制动力 6"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "braking-force-5",
+        "utility-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 45,
+      "unitCount": 550,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "braking-force-7",
+      "name": {
+        "ja": "制動力 7",
+        "en": "Braking Force 7",
+        "zh-CN": "制动力 7"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "braking-force-6"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 650,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "logistics-3",
+      "name": {
+        "ja": "物流3",
+        "en": "Logistics 3",
+        "zh-CN": "物流3"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "production-science-pack",
+        "lubricant"
+      ],
+      "researchType": "science",
+      "timeSeconds": 15,
+      "unitCount": 300,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "robotics",
+      "name": {
+        "ja": "ロボット工学",
+        "en": "Robotics",
+        "zh-CN": "机器人技术"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "electric-engine",
+        "battery"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "low-density-structure",
+      "name": {
+        "ja": "低密度構造材",
+        "en": "Low Density Structure",
+        "zh-CN": "低密度结构"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "advanced-material-processing",
+        "chemical-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 45,
+      "unitCount": 300,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "research-speed-3",
+      "name": {
+        "ja": "研究速度 3",
+        "en": "Research Speed 3",
+        "zh-CN": "研究速度 3"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "research-speed-2",
+        "chemical-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 250,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "research-speed-4",
+      "name": {
+        "ja": "研究速度 4",
+        "en": "Research Speed 4",
+        "zh-CN": "研究速度 4"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "research-speed-3"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 500,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "research-speed-5",
+      "name": {
+        "ja": "研究速度 5",
+        "en": "Research Speed 5",
+        "zh-CN": "研究速度 5"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "research-speed-4",
+        "production-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 500,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "research-speed-6",
+      "name": {
+        "ja": "研究速度 6",
+        "en": "Research Speed 6",
+        "zh-CN": "研究速度 6"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "research-speed-5",
+        "utility-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 500,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "electric-energy-distribution-2",
+      "name": {
+        "ja": "電力の配分 2",
+        "en": "Electric Energy Distribution 2",
+        "zh-CN": "电力分配 2"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "electric-energy-distribution-1",
+        "chemical-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 45,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "electric-energy-accumulators",
+      "name": {
+        "ja": "蓄電設備",
+        "en": "Electric Energy Accumulators",
+        "zh-CN": "电能储存"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "electric-energy-distribution-1",
+        "battery"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 150,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "advanced-material-processing-2",
+      "name": {
+        "ja": "発展素材加工2",
+        "en": "Advanced Material Processing 2",
+        "zh-CN": "高级材料加工2"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "advanced-material-processing",
+        "chemical-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 250,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "effect-transmission",
+      "name": {
+        "ja": "効果伝播",
+        "en": "Effect Transmission",
+        "zh-CN": "效果传递"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "processing-unit",
+        "production-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "lubricant",
+      "name": {
+        "ja": "潤滑油",
+        "en": "Lubricant",
+        "zh-CN": "润滑油"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "advanced-oil-processing"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "electric-engine",
+      "name": {
+        "ja": "電力エンジン",
+        "en": "Electric Engine",
+        "zh-CN": "电力引擎"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "lubricant"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "name": {
+        "ja": "電池",
+        "en": "Battery",
+        "zh-CN": "电池"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "sulfur-processing"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 150,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "construction-robotics",
+      "name": {
+        "ja": "建設ロボット工学",
+        "en": "Construction Robotics",
+        "zh-CN": "建设机器人技术"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "robotics"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "logistic-robotics",
+      "name": {
+        "ja": "物流ロボット工学",
+        "en": "Logistic Robotics",
+        "zh-CN": "物流机器人技术"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "robotics"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 250,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "logistic-system",
+      "name": {
+        "ja": "物流システム",
+        "en": "Logistic System",
+        "zh-CN": "物流系统"
+      },
+      "category": "logistics",
+      "policyReview": "approved",
+      "prerequisites": [
+        "utility-science-pack",
+        "logistic-robotics"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 500,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "worker-robots-speed-1",
+      "name": {
+        "ja": "作業用ロボット速度 1",
+        "en": "Worker Robots Speed 1",
+        "zh-CN": "工作机器人速度 1"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "robotics"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "worker-robots-speed-2",
+      "name": {
+        "ja": "作業用ロボット速度 2",
+        "en": "Worker Robots Speed 2",
+        "zh-CN": "工作机器人速度 2"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "worker-robots-speed-1"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "worker-robots-speed-3",
+      "name": {
+        "ja": "作業用ロボット速度 3",
+        "en": "Worker Robots Speed 3",
+        "zh-CN": "工作机器人速度 3"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "worker-robots-speed-2",
+        "utility-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 150,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "worker-robots-speed-4",
+      "name": {
+        "ja": "作業用ロボット速度 4",
+        "en": "Worker Robots Speed 4",
+        "zh-CN": "工作机器人速度 4"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "worker-robots-speed-3"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 250,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "worker-robots-speed-5",
+      "name": {
+        "ja": "作業用ロボット速度 5",
+        "en": "Worker Robots Speed 5",
+        "zh-CN": "工作机器人速度 5"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "worker-robots-speed-4",
+        "production-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 500,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "worker-robots-storage-1",
+      "name": {
+        "ja": "作業用ロボット容量 1",
+        "en": "Worker Robots Storage 1",
+        "zh-CN": "工作机器人容量 1"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "robotics"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 200,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "worker-robots-storage-2",
+      "name": {
+        "ja": "作業用ロボット容量 2",
+        "en": "Worker Robots Storage 2",
+        "zh-CN": "工作机器人容量 2"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "worker-robots-storage-1",
+        "production-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 300,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "worker-robots-storage-3",
+      "name": {
+        "ja": "作業用ロボット容量 3",
+        "en": "Worker Robots Storage 3",
+        "zh-CN": "工作机器人容量 3"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "worker-robots-storage-2",
+        "utility-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 450,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "fluid-handling",
+      "name": {
+        "ja": "流体処理",
+        "en": "Fluid Handling",
+        "zh-CN": "流体处理"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "automation-2",
+        "engine"
+      ],
+      "researchType": "science",
+      "timeSeconds": 15,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "oil-gathering",
+      "name": {
+        "ja": "原油採掘",
+        "en": "Oil Gathering",
+        "zh-CN": "原油开采"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "fluid-handling"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "oil-processing",
+      "name": {
+        "ja": "原油処理",
+        "en": "Oil Processing",
+        "zh-CN": "原油加工"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "oil-gathering"
+      ],
+      "researchType": "condition",
+      "researchTrigger": {
+        "type": "mine-entity",
+        "entities": [
+          "crude-oil"
+        ]
+      }
+    },
+    {
+      "id": "advanced-oil-processing",
+      "name": {
+        "ja": "発展的な原油処理",
+        "en": "Advanced Oil Processing",
+        "zh-CN": "高级原油加工"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "chemical-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "coal-liquefaction",
+      "name": {
+        "ja": "石炭液化",
+        "en": "Coal Liquefaction",
+        "zh-CN": "煤炭液化"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "advanced-oil-processing",
+        "production-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 200,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "sulfur-processing",
+      "name": {
+        "ja": "硫黄加工",
+        "en": "Sulfur Processing",
+        "zh-CN": "硫加工"
+      },
+      "category": "power",
+      "policyReview": "approved",
+      "prerequisites": [
+        "oil-processing"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 150,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "plastics",
+      "name": {
+        "ja": "プラスチック",
+        "en": "Plastics",
+        "zh-CN": "塑料"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "oil-processing"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 200,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "modules",
+      "name": {
+        "ja": "モジュール",
+        "en": "Modules",
+        "zh-CN": "模块"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "advanced-circuit"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "speed-module",
+      "name": {
+        "ja": "速度モジュール",
+        "en": "Speed Module",
+        "zh-CN": "速度模块"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "modules"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "speed-module-2",
+      "name": {
+        "ja": "速度モジュール2",
+        "en": "Speed Module 2",
+        "zh-CN": "速度模块2"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "speed-module",
+        "processing-unit"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "speed-module-3",
+      "name": {
+        "ja": "速度モジュール3",
+        "en": "Speed Module 3",
+        "zh-CN": "速度模块3"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "speed-module-2",
+        "production-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 300,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "productivity-module",
+      "name": {
+        "ja": "生産性モジュール",
+        "en": "Productivity Module",
+        "zh-CN": "产能模块"
+      },
+      "category": "mining",
+      "policyReview": "approved",
+      "prerequisites": [
+        "modules"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "productivity-module-2",
+      "name": {
+        "ja": "生産性モジュール2",
+        "en": "Productivity Module 2",
+        "zh-CN": "产能模块2"
+      },
+      "category": "mining",
+      "policyReview": "approved",
+      "prerequisites": [
+        "productivity-module",
+        "processing-unit"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "productivity-module-3",
+      "name": {
+        "ja": "生産性モジュール3",
+        "en": "Productivity Module 3",
+        "zh-CN": "产能模块3"
+      },
+      "category": "mining",
+      "policyReview": "approved",
+      "prerequisites": [
+        "productivity-module-2",
+        "production-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 300,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "efficiency-module",
+      "name": {
+        "ja": "効率モジュール",
+        "en": "Efficiency Module",
+        "zh-CN": "效率模块"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "modules"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "efficiency-module-2",
+      "name": {
+        "ja": "効率モジュール2",
+        "en": "Efficiency Module 2",
+        "zh-CN": "效率模块2"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "efficiency-module",
+        "processing-unit"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 75,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "efficiency-module-3",
+      "name": {
+        "ja": "効率モジュール3",
+        "en": "Efficiency Module 3",
+        "zh-CN": "效率模块3"
+      },
+      "category": "production",
+      "policyReview": "approved",
+      "prerequisites": [
+        "efficiency-module-2",
+        "production-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 300,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "mining-productivity-1",
+      "name": {
+        "ja": "採掘生産性 1",
+        "en": "Mining Productivity 1",
+        "zh-CN": "采矿产能 1"
+      },
+      "category": "mining",
+      "policyReview": "approved",
+      "prerequisites": [
+        "advanced-circuit"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 250,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "mining-productivity-2",
+      "name": {
+        "ja": "採掘生産性 2",
+        "en": "Mining Productivity 2",
+        "zh-CN": "采矿产能 2"
+      },
+      "category": "mining",
+      "policyReview": "approved",
+      "prerequisites": [
+        "mining-productivity-1",
+        "chemical-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 500,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "mining-productivity-3",
+      "name": {
+        "ja": "採掘生産性 3",
+        "en": "Mining Productivity 3",
+        "zh-CN": "采矿产能 3"
+      },
+      "category": "mining",
+      "policyReview": "approved",
+      "prerequisites": [
+        "mining-productivity-2",
+        "production-science-pack",
+        "utility-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 60,
+      "unitCount": 1000,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "circuit-network",
+      "name": {
+        "ja": "回路ネットワーク",
+        "en": "Circuit Network",
+        "zh-CN": "电路网络"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "logistic-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 15,
+      "unitCount": 100,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        }
+      ]
+    },
+    {
+      "id": "advanced-combinators",
+      "name": {
+        "ja": "高度な演算器",
+        "en": "Advanced Combinators",
+        "zh-CN": "高级组合器"
+      },
+      "category": "automation",
+      "policyReview": "approved",
+      "prerequisites": [
+        "circuit-network",
+        "chemical-science-pack"
+      ],
+      "researchType": "science",
+      "timeSeconds": 30,
+      "unitCount": 50,
+      "maxLevel": 1,
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
           "amountPerUnit": 1
         }
       ]
