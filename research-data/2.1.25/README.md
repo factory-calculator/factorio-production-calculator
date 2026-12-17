@@ -19,3 +19,8 @@ This dataset is pinned to Wube's public `factorio-data` tag `2.1.25`.
 - Do not mark the dataset available in the version registry or load it in production until the scope review, locale verification, permission record, and automated checks are complete.
 
 The dataset remains intentionally blocked from production use. The current permission and locale gates are not to be bypassed.
+
+
+## Space Age intake
+
+A separate Space Age source inventory is being reviewed. It is not a production dataset yet. See [SPACE_AGE_RESEARCH_INTAKE.md](SPACE_AGE_RESEARCH_INTAKE.md) and `space-age-intake.json` for the dependency and safety review. Base Game and Space Age remain separate.
