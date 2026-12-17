@@ -9,6 +9,7 @@ const valid = {
   provenance: {
     sourceName: "Synthetic test fixture",
     sourceUrl: "https://example.invalid/test-fixture",
+    sourceRevision: "fixture-revision-1",
     retrievedAt: "2026-11-22",
     permissionStatus: "test-fixture",
     localeStatus: "verified"
@@ -101,6 +102,11 @@ const cases = [
     const copy = structuredClone(valid);
     copy.technologies[0].prerequisites = [42];
     assert.throws(() => intake.validate(copy, { allowTestFixture: true }), /valid technology IDs/);
+  }],
+  ["source revision must be pinned for reproducible datasets", () => {
+    const copy = structuredClone(valid);
+    delete copy.provenance.sourceRevision;
+    assert.throws(() => intake.validate(copy, { allowTestFixture: true }), /sourceRevision/);
   }],
   ["provenance URL and retrieval date are validated", () => {
     const copy = structuredClone(valid);
