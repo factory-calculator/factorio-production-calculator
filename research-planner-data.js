@@ -27,6 +27,7 @@
     if (!p || typeof p !== "object" || Array.isArray(p)) fail("provenance is required");
     if (typeof p.sourceName !== "string" || !p.sourceName.trim()) fail("provenance.sourceName is required");
     if (!isHttpsUrl(p.sourceUrl)) fail("provenance.sourceUrl must be a valid HTTPS URL");
+    if (typeof p.sourceRevision !== "string" || !p.sourceRevision.trim()) fail("provenance.sourceRevision is required to pin the source data");
     if (!isRealDate(p.retrievedAt)) fail("provenance.retrievedAt must be a real YYYY-MM-DD date");
     if (p.permissionStatus !== "approved" && !(opts.allowTestFixture === true && p.permissionStatus === "test-fixture")) fail("Dataset is blocked until permissionStatus is approved");
     if (p.permissionStatus === "approved" && (typeof p.permissionReference !== "string" || !p.permissionReference.trim())) fail("Approved datasets require provenance.permissionReference");
