@@ -134,7 +134,17 @@
       return { count, speedMultiplier };
     });
     if (researchFacilityCount > 10000 || !Number.isFinite(totalResearchSpeed)) throw new Error("Total research facility count exceeds the limit");
-    const completed = new Set(Array.isArray(request.completed) ? request.completed : []);
+    if (request.completed != null && !Array.isArray(request.completed)) {
+      throw new Error("Completed technologies must be an array");
+    }
+    const completed = new Set();
+    for (const id of (request.completed || [])) {
+      if (typeof id !== "string" || !dataset.technologies.has(id)) {
+        throw new Error("Invalid or unavailable completed technology: " + String(id));
+      }
+      if (completed.has(id)) throw new Error("Duplicate completed technology: " + id);
+      completed.add(id);
+    }
     const currentLevels = request.currentLevels == null ? {} : request.currentLevels;
     if (!currentLevels || typeof currentLevels !== "object" || Array.isArray(currentLevels)) {
       throw new Error("Current research levels must be an object");
