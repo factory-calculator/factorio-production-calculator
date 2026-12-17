@@ -139,6 +139,25 @@ const cases = [
   }]
 ];
 
+const spaceAgeIntake = require("./research-data/2.1.25/space-age-intake.json");
+cases.push(["Space Age source inventory remains blocked until prerequisite closure is complete", () => {
+  assert.equal(spaceAgeIntake.edition, "spaceage");
+  assert.equal(spaceAgeIntake.status, "intake-only-not-a-release-dataset");
+  assert.equal(spaceAgeIntake.summary.sourceTechnologyCount, 75);
+  assert.equal(spaceAgeIntake.summary.excludedByConservativePolicy, 39);
+  assert.equal(spaceAgeIntake.summary.candidateCount, 36);
+  assert.equal(spaceAgeIntake.summary.candidatesWithUnresolvedPrerequisiteChains, 35);
+  assert.equal(spaceAgeIntake.summary.candidatesWithClosedPrerequisiteChains, 1);
+  const ids = new Set(spaceAgeIntake.technologies.map(tech => tech.id));
+  assert.equal(ids.size, spaceAgeIntake.technologies.length);
+  assert.ok(spaceAgeIntake.technologies.every(tech => !/(weapon|artillery|railgun|turret|military|combat|biter|captiv|armor|demolisher|corpse)/i.test(tech.id + " " + (tech.researchTrigger || ""))));
+  for (const tech of spaceAgeIntake.technologies) {
+    if (tech.prerequisiteStatus === "closed-with-current-reviewed-data") {
+      for (const prerequisite of tech.prerequisites) assert.ok(ids.has(prerequisite) || baseGameDataset.technologies.some(baseTech => baseTech.id === prerequisite), "unclosed prerequisite: " + tech.id + " -> " + prerequisite);
+    }
+  }
+}]);
+
 const baseGameDataset = require("./research-data/2.1.25/base-game.json");
 cases.push(["Base Game intake has a closed, normalized non-combat prerequisite graph", () => {
   assert.equal(baseGameDataset.edition, "base");
