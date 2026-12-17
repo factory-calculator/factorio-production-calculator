@@ -1,0 +1,1060 @@
+{
+  "schemaVersion": 1,
+  "edition": "spaceage",
+  "gameVersion": "2.1.25",
+  "provenance": {
+    "sourceName": "Wube Factorio data (tag 2.1.25)",
+    "sourceUrl": "https://github.com/wube/factorio-data/tree/2.1.25/space-age/prototypes",
+    "sourceRevision": "5c03eaa19ce840f4ab2d756934e45a5639826b99",
+    "retrievedAt": "2026-12-18"
+  },
+  "status": "intake-only-not-a-release-dataset",
+  "summary": {
+    "sourceTechnologyCount": 75,
+    "excludedByConservativePolicy": 37,
+    "candidateCount": 38,
+    "candidatesWithUnresolvedPrerequisiteChains": 43,
+    "candidatesWithClosedPrerequisiteChains": -5
+  },
+  "policy": "Candidate inventory only. Combat, military, weapon, armor, biter/captivity-related entries and all dependent chains are omitted. Entries are not approved for production until their complete prerequisite closure, locale names, source permission record, and policy review are verified.",
+  "unresolvedPrerequisiteIds": [
+    "battery-mk2-equipment",
+    "power-armor",
+    "recycling",
+    "rocket-silo",
+    "space-science-pack",
+    "worker-robots-speed-6"
+  ],
+  "technologies": [
+    {
+      "id": "space-platform",
+      "prerequisites": [
+        "rocket-silo"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": null,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"create-space-platform\"",
+      "prerequisiteStatus": "requires-base-dataset-review"
+    },
+    {
+      "id": "landing-pad-unloading-bay",
+      "prerequisites": [
+        "space-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 750,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "requires-base-dataset-review"
+    },
+    {
+      "id": "space-platform-thruster",
+      "prerequisites": [
+        "space-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 500,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "requires-base-dataset-review"
+    },
+    {
+      "id": "planet-discovery-vulcanus",
+      "prerequisites": [
+        "space-platform-thruster"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 1000,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "planet-discovery-gleba",
+      "prerequisites": [
+        "space-platform-thruster",
+        "landfill"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 1000,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "planet-discovery-fulgora",
+      "prerequisites": [
+        "space-platform-thruster",
+        "electric-energy-accumulators"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 1000,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "worker-robots-speed-7",
+      "prerequisites": [
+        "worker-robots-speed-6",
+        "electromagnetic-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "electromagnetic-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": null,
+      "countFormula": "2^(L-6)*1000",
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "requires-base-dataset-review"
+    },
+    {
+      "id": "battery-mk3-equipment",
+      "prerequisites": [
+        "battery-mk2-equipment",
+        "electromagnetic-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "electromagnetic-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 500,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "requires-base-dataset-review"
+    },
+    {
+      "id": "toolbelt-equipment",
+      "prerequisites": [
+        "power-armor",
+        "toolbelt",
+        "carbon-fiber"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 30,
+      "unitCount": 300,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "requires-base-dataset-review"
+    },
+    {
+      "id": "calcite-processing",
+      "prerequisites": [
+        "planet-discovery-vulcanus"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": null,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"mine-entity\",\n      entities = {\"calcite\"}",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "agriculture",
+      "prerequisites": [
+        "planet-discovery-gleba"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": null,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"mine-entity\",\n      entities = {\"iron-stromatolite\"}",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "yumako",
+      "prerequisites": [
+        "agriculture"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": null,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"mine-entity\",\n      entities = {\"yumako-tree\"}",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "biochamber",
+      "prerequisites": [
+        "yumako",
+        "jellynut"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": 10,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"craft-item\",\n      item = \"nutrients\",\n      count = 10",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "jellynut",
+      "prerequisites": [
+        "agriculture"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": null,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"mine-entity\",\n      entities = {\"jellystem\"}",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "bioflux",
+      "prerequisites": [
+        "biochamber"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": null,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"craft-item\",\n      item = \"biochamber\"",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "artificial-soil",
+      "prerequisites": [
+        "yumako",
+        "jellynut"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": 500,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"craft-item\",\n      item = \"nutrients\",\n      count = 500",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "bacteria-cultivation",
+      "prerequisites": [
+        "bioflux"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": null,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"craft-item\",\n      item = \"bioflux\"",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "bioflux-processing",
+      "prerequisites": [
+        "bioflux"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": 25,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"craft-item\",\n      item = \"bioflux\",\n      count = 25",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "agricultural-science-pack",
+      "prerequisites": [
+        "bioflux-processing",
+        "bacteria-cultivation",
+        "artificial-soil"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": 100,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"craft-item\",\n      item = \"bioflux\",\n      count = 100",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "tree-seeding",
+      "prerequisites": [
+        "agricultural-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 50,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "stack-inserter",
+      "prerequisites": [
+        "carbon-fiber",
+        "production-science-pack",
+        "utility-science-pack",
+        "bulk-inserter"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 1000,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "transport-belt-capacity-1",
+      "prerequisites": [
+        "stack-inserter"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 2000,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "transport-belt-capacity-2",
+      "prerequisites": [
+        "transport-belt-capacity-1",
+        "inserter-capacity-bonus-7"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 3000,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "carbon-fiber",
+      "prerequisites": [
+        "agricultural-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 500,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "health",
+      "prerequisites": [
+        "agricultural-science-pack",
+        "utility-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": null,
+      "countFormula": "2^L*50",
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "fish-breeding",
+      "prerequisites": [
+        "tree-seeding"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 500,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "holmium-processing",
+      "prerequisites": [
+        "recycling"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": null,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"craft-item\",\n      item = \"holmium-ore\"",
+      "prerequisiteStatus": "requires-base-dataset-review"
+    },
+    {
+      "id": "electromagnetic-plant",
+      "prerequisites": [
+        "holmium-processing"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": 50,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"craft-item\",\n      item = \"holmium-plate\",\n      count = 50",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "electromagnetic-science-pack",
+      "prerequisites": [
+        "electromagnetic-plant"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": null,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"craft-item\",\n      item = \"supercapacitor\"",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "lightning-collector",
+      "prerequisites": [
+        "electromagnetic-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "electromagnetic-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 1000,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "heating-tower",
+      "prerequisites": [
+        "planet-discovery-gleba"
+      ],
+      "sciencePacks": [],
+      "timeSeconds": null,
+      "unitCount": null,
+      "countFormula": null,
+      "researchType": "condition",
+      "researchTrigger": "type = \"mine-entity\",\n      entities = {\"copper-stromatolite\"}",
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "advanced-asteroid-processing",
+      "prerequisites": [
+        "agricultural-science-pack",
+        "production-science-pack",
+        "utility-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": 2000,
+      "countFormula": null,
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "asteroid-productivity",
+      "prerequisites": [
+        "advanced-asteroid-processing"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "utility-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "space-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": null,
+      "countFormula": "1.5^L*1000",
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "processing-unit-productivity",
+      "prerequisites": [
+        "electromagnetic-science-pack",
+        "production-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "electromagnetic-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": null,
+      "countFormula": "1.5^L*1000",
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "scrap-recycling-productivity",
+      "prerequisites": [
+        "electromagnetic-science-pack",
+        "production-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "electromagnetic-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": null,
+      "countFormula": "1.5^L*500",
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "steel-plate-productivity",
+      "prerequisites": [
+        "production-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": null,
+      "countFormula": "1.5^L*1000",
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "plastic-bar-productivity",
+      "prerequisites": [
+        "agricultural-science-pack",
+        "production-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": null,
+      "countFormula": "1.5^L*1000",
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    },
+    {
+      "id": "rocket-fuel-productivity",
+      "prerequisites": [
+        "agricultural-science-pack",
+        "production-science-pack"
+      ],
+      "sciencePacks": [
+        {
+          "id": "automation-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "logistic-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "chemical-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "production-science-pack",
+          "amountPerUnit": 1
+        },
+        {
+          "id": "agricultural-science-pack",
+          "amountPerUnit": 1
+        }
+      ],
+      "timeSeconds": 60,
+      "unitCount": null,
+      "countFormula": "1.5^L*1000",
+      "researchType": "science",
+      "researchTrigger": null,
+      "prerequisiteStatus": "source-reference-found"
+    }
+  ]
+}
