@@ -91,6 +91,12 @@ check("completed prerequisite is not charged again", () => {
   assert.deepEqual(r.technologies.map(x => x.id), ["logistics"]);
   assert.equal(r.sciencePacks["automation-science-pack"], 20);
 });
+check("completed technology input is validated strictly", () => {
+  assert.throws(() => planner.plan(base, { edition: "base", targets: [{ id: "logistics" }], completed: "automation" }), /must be an array/);
+  assert.throws(() => planner.plan(base, { edition: "base", targets: [{ id: "logistics" }], completed: ["not-real"] }), /unavailable completed technology/);
+  assert.throws(() => planner.plan(base, { edition: "base", targets: [{ id: "logistics" }], completed: ["automation", "automation"] }), /Duplicate completed technology/);
+  assert.throws(() => planner.plan(base, { edition: "base", targets: [{ id: "logistics" }], completed: ["combat-demo"] }), /unavailable completed technology/);
+});
 check("current level and infinite research levels are calculated", () => {
   const r = planner.plan(base, { edition: "base", targets: [{ id: "infinite-demo", level: 3 }], currentLevels: { "infinite-demo": 1 }, completed: ["automation"] });
   assert.equal(r.sciencePacks["automation-science-pack"], 2 * (120 + 130));
