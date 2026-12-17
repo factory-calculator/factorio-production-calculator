@@ -13,7 +13,7 @@ This is a source-review inventory, **not** a production research dataset.
 
 ## Why the intake is not ready
 
-The current reviewed Base Game dataset does not contain three prerequisite definitions needed by the Space Age candidate graph: `rocket-silo`, `space-science-pack`, and `worker-robots-speed-6`. The Space Age source also refers to `recycling`, which was not found as a technology definition in the pinned Base Game, Quality, or Space Age technology prototype files inspected for this intake.
+The current reviewed Base Game dataset does not contain three prerequisite definitions needed by the Space Age candidate graph: `rocket-silo`, `space-science-pack`, and `worker-robots-speed-6`. The Space Age source also refers to `recycling`, which was not found as a technology definition in the pinned Base Game, Quality, or Space Age technology prototype files inspected for this intake. A repository-wide tree review also found `recycler/recycling.lua`; inspection shows recipe-generation logic there, not a `technology` prototype definition for the missing prerequisite. The separate Quality technology file was checked as well and does not supply it.
 
 These are dependency gaps, not permission to guess or silently omit prerequisites. The intake records preserve source IDs and research parameters while marking affected chains as unresolved.
 
