@@ -11,15 +11,13 @@
   "status": "intake-only-not-a-release-dataset",
   "summary": {
     "sourceTechnologyCount": 75,
-    "excludedByConservativePolicy": 37,
-    "candidateCount": 38,
-    "candidatesWithUnresolvedPrerequisiteChains": 43,
-    "candidatesWithClosedPrerequisiteChains": -5
+    "excludedByConservativePolicy": 39,
+    "candidateCount": 36,
+    "candidatesWithUnresolvedPrerequisiteChains": 35,
+    "candidatesWithClosedPrerequisiteChains": 1
   },
-  "policy": "Candidate inventory only. Combat, military, weapon, armor, biter/captivity-related entries and all dependent chains are omitted. Entries are not approved for production until their complete prerequisite closure, locale names, source permission record, and policy review are verified.",
+  "policy": "Candidate inventory only. Combat, military, weapon, armor, biter/captivity-related entries, entries with demolisher/corpse triggers, and all dependent chains are omitted. No candidate is approved for production. Locale names, source permission record, and complete dependency closure must be verified before creating a release dataset.",
   "unresolvedPrerequisiteIds": [
-    "battery-mk2-equipment",
-    "power-armor",
     "recycling",
     "rocket-silo",
     "space-science-pack",
@@ -37,7 +35,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"create-space-platform\"",
-      "prerequisiteStatus": "requires-base-dataset-review"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "landing-pad-unloading-bay",
@@ -67,7 +65,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "requires-base-dataset-review"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "space-platform-thruster",
@@ -97,7 +95,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "requires-base-dataset-review"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "planet-discovery-vulcanus",
@@ -127,7 +125,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "planet-discovery-gleba",
@@ -158,7 +156,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "planet-discovery-fulgora",
@@ -189,7 +187,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "worker-robots-speed-7",
@@ -232,82 +230,7 @@
       "countFormula": "2^(L-6)*1000",
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "requires-base-dataset-review"
-    },
-    {
-      "id": "battery-mk3-equipment",
-      "prerequisites": [
-        "battery-mk2-equipment",
-        "electromagnetic-science-pack"
-      ],
-      "sciencePacks": [
-        {
-          "id": "automation-science-pack",
-          "amountPerUnit": 1
-        },
-        {
-          "id": "logistic-science-pack",
-          "amountPerUnit": 1
-        },
-        {
-          "id": "chemical-science-pack",
-          "amountPerUnit": 1
-        },
-        {
-          "id": "utility-science-pack",
-          "amountPerUnit": 1
-        },
-        {
-          "id": "space-science-pack",
-          "amountPerUnit": 1
-        },
-        {
-          "id": "electromagnetic-science-pack",
-          "amountPerUnit": 1
-        }
-      ],
-      "timeSeconds": 60,
-      "unitCount": 500,
-      "countFormula": null,
-      "researchType": "science",
-      "researchTrigger": null,
-      "prerequisiteStatus": "requires-base-dataset-review"
-    },
-    {
-      "id": "toolbelt-equipment",
-      "prerequisites": [
-        "power-armor",
-        "toolbelt",
-        "carbon-fiber"
-      ],
-      "sciencePacks": [
-        {
-          "id": "automation-science-pack",
-          "amountPerUnit": 1
-        },
-        {
-          "id": "logistic-science-pack",
-          "amountPerUnit": 1
-        },
-        {
-          "id": "chemical-science-pack",
-          "amountPerUnit": 1
-        },
-        {
-          "id": "space-science-pack",
-          "amountPerUnit": 1
-        },
-        {
-          "id": "agricultural-science-pack",
-          "amountPerUnit": 1
-        }
-      ],
-      "timeSeconds": 30,
-      "unitCount": 300,
-      "countFormula": null,
-      "researchType": "science",
-      "researchTrigger": null,
-      "prerequisiteStatus": "requires-base-dataset-review"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "calcite-processing",
@@ -320,7 +243,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"mine-entity\",\n      entities = {\"calcite\"}",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "agriculture",
@@ -333,7 +256,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"mine-entity\",\n      entities = {\"iron-stromatolite\"}",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "yumako",
@@ -346,7 +269,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"mine-entity\",\n      entities = {\"yumako-tree\"}",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "biochamber",
@@ -360,7 +283,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"craft-item\",\n      item = \"nutrients\",\n      count = 10",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "jellynut",
@@ -373,7 +296,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"mine-entity\",\n      entities = {\"jellystem\"}",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "bioflux",
@@ -386,7 +309,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"craft-item\",\n      item = \"biochamber\"",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "artificial-soil",
@@ -400,7 +323,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"craft-item\",\n      item = \"nutrients\",\n      count = 500",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "bacteria-cultivation",
@@ -413,7 +336,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"craft-item\",\n      item = \"bioflux\"",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "bioflux-processing",
@@ -426,7 +349,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"craft-item\",\n      item = \"bioflux\",\n      count = 25",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "agricultural-science-pack",
@@ -441,7 +364,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"craft-item\",\n      item = \"bioflux\",\n      count = 100",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "tree-seeding",
@@ -475,7 +398,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "stack-inserter",
@@ -520,7 +443,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "transport-belt-capacity-1",
@@ -562,7 +485,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "transport-belt-capacity-2",
@@ -605,7 +528,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "carbon-fiber",
@@ -639,7 +562,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "health",
@@ -678,7 +601,7 @@
       "countFormula": "2^L*50",
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "fish-breeding",
@@ -712,7 +635,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "holmium-processing",
@@ -725,7 +648,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"craft-item\",\n      item = \"holmium-ore\"",
-      "prerequisiteStatus": "requires-base-dataset-review"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "electromagnetic-plant",
@@ -738,7 +661,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"craft-item\",\n      item = \"holmium-plate\",\n      count = 50",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "electromagnetic-science-pack",
@@ -751,7 +674,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"craft-item\",\n      item = \"supercapacitor\"",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "lightning-collector",
@@ -785,7 +708,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "heating-tower",
@@ -798,7 +721,7 @@
       "countFormula": null,
       "researchType": "condition",
       "researchTrigger": "type = \"mine-entity\",\n      entities = {\"copper-stromatolite\"}",
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "advanced-asteroid-processing",
@@ -842,7 +765,7 @@
       "countFormula": null,
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "asteroid-productivity",
@@ -884,7 +807,7 @@
       "countFormula": "1.5^L*1000",
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "processing-unit-productivity",
@@ -919,7 +842,7 @@
       "countFormula": "1.5^L*1000",
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "scrap-recycling-productivity",
@@ -954,7 +877,7 @@
       "countFormula": "1.5^L*500",
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "steel-plate-productivity",
@@ -984,7 +907,7 @@
       "countFormula": "1.5^L*1000",
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "closed-with-current-reviewed-data"
     },
     {
       "id": "plastic-bar-productivity",
@@ -1019,7 +942,7 @@
       "countFormula": "1.5^L*1000",
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     },
     {
       "id": "rocket-fuel-productivity",
@@ -1054,7 +977,7 @@
       "countFormula": "1.5^L*1000",
       "researchType": "science",
       "researchTrigger": null,
-      "prerequisiteStatus": "source-reference-found"
+      "prerequisiteStatus": "requires-base-game-prerequisite-intake"
     }
   ]
 }
